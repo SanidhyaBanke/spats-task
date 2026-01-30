@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Defender</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-overlay">
+            <div class="score-board">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="lives">Lives: <span id="lives">3</span></div>
+                <div class="level">Level: <span id="level">1</span></div>
+            </div>
+            <div class="controls">← → Move | SPACE Shoot</div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div id="startScreen" class="screen-overlay">
+            <div class="screen-content">
+                <h1>🚀 COSMIC DEFENDER</h1>
+                <p>Protect the galaxy from invasion!</p>
+                <p><strong>← → Arrow Keys</strong> Move | <strong>SPACE</strong> Shoot</p>
+                <button id="startBtn">PLAY GAME</button>
+            </div>
+        </div>
+
+        <div id="gameOverScreen" class="screen-overlay hidden">
+            <div class="screen-content">
+                <h1>GAME PAUSED</h1>
+                <p>Interactive Space Shooter Demo</p>
+                <button id="restartBtn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
